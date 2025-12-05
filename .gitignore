@@ -1,0 +1,18 @@
+# --- .gitignore ---
+
+# Ignorar el entorno virtual
+venv/
+.venv/
+env/
+
+# Ignorar archivos compilados de Python (basura)
+__pycache__/
+*.pyc
+
+# Ignorar datos pesados (el dataset de 30MB+)
+*.csv
+*.zip
+/data/
+
+# Ignorar archivos de sistema
+.DS_Store
